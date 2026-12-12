@@ -30,13 +30,21 @@ html,body{width:100%;height:100%;min-height:100%;overflow:hidden}body{background
 .decor-layer{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}.decor-icon{position:absolute;display:grid;place-items:center;width:clamp(28px,4.4vw,52px);height:clamp(28px,4.4vw,52px);border-radius:16px;background:#fffdf3a3;border:1px solid #ffffffb3;box-shadow:0 7px 22px #14271e18;backdrop-filter:blur(3px);font-size:clamp(17px,2.2vw,28px);opacity:.82;animation:decorDrift 6s ease-in-out infinite;animation-delay:var(--delay);transform:rotate(-5deg)}.decor-2{border-radius:50%;transform:rotate(4deg);animation-duration:7.4s}.decor-3{width:clamp(25px,3.7vw,44px);height:clamp(25px,3.7vw,44px);border-radius:14px;animation-duration:5.4s}.funny-quip{position:absolute;z-index:8;left:50%;top:45%;max-width:min(310px,64vw);padding:11px 15px;background:#15392fe9;color:#fffdf1;border:1px solid #ffffff8c;border-radius:18px 18px 18px 5px;box-shadow:0 12px 30px #0d201b48;font-size:clamp(12px,1.2vw,15px);font-weight:900;line-height:1.35;text-align:center;pointer-events:none;animation:quipPop 2.8s cubic-bezier(.18,.78,.25,1) forwards}.funny-quip:after{content:"";position:absolute;left:20px;bottom:-8px;width:14px;height:14px;background:#15392fe9;border-right:1px solid #ffffff8c;border-bottom:1px solid #ffffff8c;transform:rotate(45deg)}@keyframes decorDrift{0%,100%{translate:0 0;rotate:-5deg}50%{translate:0 -10px;rotate:4deg}}@keyframes quipPop{0%{opacity:0;transform:translate(-50%,15px) scale(.88)}12%{opacity:1;transform:translate(-50%,0) scale(1)}78%{opacity:1;transform:translate(-50%,-6px) scale(1)}100%{opacity:0;transform:translate(-50%,-28px) scale(.96)}}
 @media(max-width:560px){.decor-icon{width:28px;height:28px;border-radius:10px;font-size:16px}.funny-quip{top:43%;max-width:66vw;padding:9px 11px;font-size:11px}}
 
+
+/* CHPOK, settings, removed side task panel, room controls */
+.top-actions{gap:7px}.top-actions .quiet-btn{font-size:12px;padding:10px 13px}.shop-button{background:#ec8757!important;color:#fff!important;border-color:#e87945!important;font-weight:1000!important}.room-button{background:#dceba9!important;color:#304635!important}.side{display:none!important}.layout{grid-template-columns:245px minmax(0,1fr)}.action-row{grid-template-columns:1fr}.mini-action{display:none!important}.shop-modal{width:min(940px,96vw);max-height:88vh;overflow:auto}.mini-modal,.settings-modal{width:min(560px,95vw);max-height:88vh;overflow:auto}.shop-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.shop-head h2{font-size:27px;margin:5px 0}.shop-head p{margin:0 0 10px;color:#748077;font-size:13px}.close-modal{border:0;background:#edf0e6;border-radius:12px;width:38px;height:38px;font-size:23px;cursor:pointer;flex:0 0 auto}.shop-meta{padding:10px 12px;background:#f3f5e9;border-radius:12px;font-size:12px;color:#607063;margin:9px 0 13px}.store-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.store-item{display:flex;gap:12px;padding:14px;border:1px solid #e2e5d9;border-radius:17px;background:#fffefa}.item-icon{width:48px;height:48px;border-radius:15px;background:#f0f2e6;display:grid;place-items:center;font-size:26px;flex:0 0 auto}.item-main{min-width:0;flex:1}.item-main h3{font-size:15px;margin:0 0 4px}.item-caption{font-size:11px;font-style:italic;color:#817264;margin:0 0 6px;line-height:1.3}.item-effect,.item-threshold{font-size:11px;color:#607063;margin:5px 0}.minigame-picks{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}.minigame-picks button,.item-buy,.theme-toggle,.reset-danger{border:0;border-radius:9px;padding:8px 10px;font-size:10px;font-weight:900;cursor:pointer;background:#e6efcb;color:#294633}.item-buy{font-size:11px;padding:9px 12px}.item-owned{display:inline-block;background:#e7f2df;color:#436245;border-radius:9px;padding:8px 10px;font-size:11px;font-weight:900}.item-need{font-size:10px;color:#aa6a3e;font-weight:800;margin-top:8px}.settings-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid #e5e7dd}.settings-row b,.settings-row small{display:block}.settings-row small{font-size:11px;color:#778378;margin-top:4px}.reset-danger{background:#f5ddd6;color:#923e31;font-size:11px}.minigame-backdrop{z-index:45}.mini-prompt{text-align:center;font-size:15px;line-height:1.4}.answer-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}.answer-btn{border:1px solid #dce4d1;background:#f5f7ee;border-radius:13px;padding:13px;font-size:17px;font-weight:900;cursor:pointer}.mini-feedback{text-align:center;font-size:11px;color:#728074}.maze-grid{display:grid;grid-template-columns:repeat(5,42px);gap:4px;justify-content:center;margin:12px auto}.maze-cell{width:42px;height:42px;background:#eef2e4;border-radius:8px;display:grid;place-items:center;font-size:21px}.maze-cell.wall{background:#506956}.maze-cell.exit{background:#dff0ac}.maze-controls{display:grid;justify-items:center;gap:4px}.maze-controls>div{display:flex;gap:5px}.maze-controls button{border:0;background:#e5edcf;border-radius:9px;width:44px;height:38px;font-size:18px;font-weight:900;cursor:pointer}.cup-row{display:flex;justify-content:center;gap:12px;margin:20px 0}.cup-btn{border:1px solid #e4e4d8;background:#f9f6e9;border-radius:15px;min-width:94px;padding:14px 9px;font-size:30px;cursor:pointer;transition:transform .25s}.cup-btn small{display:block;font-size:10px;font-weight:800;color:#68756a}.cup-btn.shuffling{animation:cupJiggle .38s ease-in-out}.room-items{position:absolute;inset:0;pointer-events:none;z-index:4}.room-item-icon{position:absolute;display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#fffdf0dc;box-shadow:0 6px 18px #19261e2e;font-size:24px;animation:decorDrift 4s ease-in-out infinite}.room-button{display:none}.scene.dorm{background:linear-gradient(180deg,#dfe7d8 0%,#e8e4d2 68%,#9d7552 68%,#876649 72%,#77816d 72%,#66745f 100%)}.scene.dorm:before{content:"";position:absolute;left:8%;top:12%;width:27%;height:38%;border:9px solid #f3eee0;border-radius:10px;background:linear-gradient(90deg,#a9c7c2 0 48%,#f4eee0 48% 53%,#a9c7c2 53%);box-shadow:0 6px 16px #23362d2b;z-index:1}.scene.dorm:after{content:"";position:absolute;left:0;right:0;bottom:28%;height:4px;background:#f4ecdc;z-index:1}
+@keyframes cupJiggle{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-14px) rotate(-8deg)}70%{transform:translateY(3px) rotate(6deg)}}
+body.dark-mode{background:#101814;color:#edf1e7}body.dark-mode .panel,body.dark-mode .stat,body.dark-mode .progress-card,body.dark-mode .journey,body.dark-mode .side-card{background:#1b2822e8;border-color:#38483d;color:#edf1e7}body.dark-mode .stat-label,body.dark-mode .stage-place,body.dark-mode .progress-caption,body.dark-mode .side-card p,body.dark-mode .task-desc,body.dark-mode .helper{color:#b9c4b8}body.dark-mode .quiet-btn,body.dark-mode .mini-action,body.dark-mode .close-modal{background:#23332b;color:#edf1e7;border-color:#425446}body.dark-mode .scene-bubble,body.dark-mode .checkpoint,body.dark-mode .store-item,body.dark-mode .settings-row{background:#1b2822e8;color:#edf1e7;border-color:#39493e}body.dark-mode .shop-meta,body.dark-mode .authority-note,body.dark-mode .task{background:#26352c;color:#edf1e7;border-color:#415244}body.dark-mode .shop-head p,body.dark-mode .item-effect,body.dark-mode .item-threshold,body.dark-mode .settings-row small{color:#bdc8bc}body.dark-mode .answer-btn,body.dark-mode .maze-cell,body.dark-mode .cup-btn{background:#25362d;color:#f3f5ed;border-color:#4b5e50}body.dark-mode .maze-cell.wall{background:#647a67}
+@media(max-width:800px){.store-grid{grid-template-columns:1fr}.top-actions .quiet-btn{font-size:10px;padding:8px}.shop-modal{padding:16px}.store-item{padding:10px}.item-icon{width:40px;height:40px;font-size:22px}}
+@media(max-width:560px){.top-actions{gap:4px}.top-actions .quiet-btn{font-size:9px;padding:7px 8px}.cup-row{gap:5px}.cup-btn{min-width:75px;padding:11px 5px}.maze-grid{grid-template-columns:repeat(5,36px)}.maze-cell{width:36px;height:36px}}
+
 </style>
 </head>
 <body>
 <div class="app">
   <header class="topbar">
     <div class="brand"><div class="brand-mark">✦</div><div><h1>От начала до конца</h1><p>Путь от первой комнаты до большой ответственности</p></div></div>
-    <div class="top-actions"><button class="quiet-btn" id="soundBtn" title="Звук">🔈 Звук: выкл.</button><button class="quiet-btn" id="resetBtn" title="Сбросить сохранение">↻ Сброс</button></div>
+    <div class="top-actions"><button class="quiet-btn shop-button" id="shopBtn">🛒 ЧПОК</button><button class="quiet-btn room-button" id="roomBtn">🛏 Моя комната</button><button class="quiet-btn" id="settingsBtn">⚙ Настройки</button></div>
   </header>
   <section class="stats" aria-label="Показатели героя">
     <div class="stat"><div class="stat-icon">📘</div><div><div class="stat-label">Выучка</div><div class="stat-value" id="skillStat">0</div></div></div>
@@ -58,14 +66,11 @@ html,body{width:100%;height:100%;min-height:100%;overflow:hidden}body{background
         <div class="progress-top"><span class="progress-caption" id="progressCaption">Выучка на этом этапе</span><span class="progress-count" id="progressCount">0 / 50</span></div>
         <div class="bar"><div class="bar-fill" id="progressFill"></div></div>
         <div class="progress-foot"><div class="stamina-wrap"><span>⚡ Стамина</span><div class="stamina-track"><div class="stamina-fill" id="staminaFill"></div></div><span class="stamina-num" id="staminaText">68 / 100</span></div><span class="helper" id="regenHint">Клик приносит +1 выучку и немного сил</span></div>
-        <div class="action-row"><button class="main-action" id="clickBtn">Сделать первый шаг <span class="tap-hint">Нажми или коснись экрана</span></button><button class="mini-action" id="taskScrollBtn">К заданиям ↓</button></div>
+        <div class="action-row"><button class="main-action" id="clickBtn">Сделать первый шаг <span class="tap-hint">Нажми или коснись экрана</span></button></div>
         <div id="checkpointMount"></div>
       </section>
     </main>
-    <aside class="side">
-      <section class="side-card panel"><h3>Задания этапа</h3><div class="task-list" id="taskList"></div><div class="tipline">Задания тратят стамину. Отказ уменьшает текущую выучку и влияет на авторитет.</div></section>
-      <section class="side-card panel authority-card"><h3>Как это работает</h3><div class="authority-note"><span class="emoji">🧭</span><p><b>Клики — выучка.</b> Каждый шаг приближает к следующему этапу. Клики понемногу возвращают стамину.</p></div><div class="authority-note" style="margin-top:8px"><span class="emoji">🤝</span><p><b>Задания — авторитет.</b> Решения меняют отношение окружающих к герою.</p></div></section>
-    </aside>
+
   </div>
   <div class="footer-note">Прогресс сохраняется автоматически на этом устройстве · ранняя версия</div>
 </div>
@@ -90,10 +95,21 @@ const stages=[
  {title:'АГЗ · заместитель начальника факультета',place:'АГЗ · руководящая должность',eyebrow:'Работа факультета',tag:'АГЗ',goal:680,hero:'academy',scene:'agz',label:'АГЗ · ФАКУЛЬТЕТ',action:'Скоординировать работу',blurb:'Ты объединяешь учебные задачи, людей и общий план.',bubble:'<b>Каждый на своём месте.</b><br>Помоги команде сработаться.',tasks:[{title:'Поехать на КМБ и «задрочить» поступающих',desc:'Проведи интенсивную, но трезвую и безопасную подготовку по расписанию — без запугивания и перегибов.',cost:26,delta:3,reward:'+3 к авторитету'},{title:'Сделать так ещё два раза',desc:'Повтори КМБ ещё два цикла и каждый раз улучшай план подготовки.',cost:30,delta:4,reward:'+4 к авторитету'},{title:'Вернуться в Академию в отпуск',desc:'Вернись в Академию и используй отпуск, чтобы восстановиться.',cost:18,delta:3,reward:'+3 к авторитету'},{title:'Кайфануть',desc:'Выдели время на отдых и перезагрузку.',cost:12,delta:2,reward:'+2 к авторитету'},{title:'Показать, кто тут папка',desc:'Покажи лидерство личным примером и помоги команде собраться.',cost:20,delta:4,reward:'+4 к авторитету'}]},
  {title:'АГЗ · начальник факультета',place:'АГЗ · финал первого маршрута',eyebrow:'Большая ответственность',tag:'НАЧАЛЬНИК ФАКУЛЬТЕТА',goal:740,hero:'academy',scene:'agz',label:'АГЗ · РУКОВОДСТВО',action:'Сделать финальный шаг',blurb:'Путь от первой комнаты привёл к большой ответственности. Это финал первой версии — и, возможно, только начало.',bubble:'<b>От начала до конца.</b><br>А дальше — новая история.',tasks:[{title:'ЕБСТИ ВСЕХ И ВСЯ',desc:'Разгреби хаос в расписании и наведи порядок без унижения людей.',cost:24,delta:4,reward:'+4 к авторитету'},{title:'ДРОЧИТЬ ПО УСТАВУ',desc:'Проведи занятия по уставу и проверки — последовательно и без произвола.',cost:24,delta:4,reward:'+4 к авторитету'},{title:'ЕБАТЬ ЗА ПРОТИВОГАЗ',desc:'Проведи безопасную тренировку с противогазом и проверь, что курс знает порядок действий.',cost:22,delta:4,reward:'+4 к авторитету'},{title:'КУРСАНТ ЧИХНУЛ — ВЗЫСКАНИЕ?',desc:'Сначала проверь самочувствие. Взыскание — за реальное нарушение, не за чих.',cost:16,delta:3,reward:'+3 к авторитету'},{title:'Выслуживаться перед начальником Академии',desc:'Доложи о результатах факультета чётко и по делу, без пустой лести.',cost:20,delta:4,reward:'+4 к авторитету'},{title:'Готовиться к поступлению в Генштаб',desc:'Составь план следующего карьерного шага и начни готовиться к поступлению.',cost:28,delta:5,reward:'+5 к авторитету'}]}
 ];
+
+const TASK_ACCEPT_COST=30, TASK_REFUSE_STAMINA=20, TASK_REFUSE_SKILL=30, TASK_REFUSE_AUTHORITY=10;
+const shopItems=[
+ {id:'silver',name:'Сильвер',icon:'🧴',caption:'начисть ка берцы первачок, и будет тебе здесь урок',threshold:30,type:'permanent',bonus:1,effect:'+1 выучка за каждый клик навсегда'},
+ {id:'triangle',name:'Треугольник',icon:'🔺',caption:'кушай кушай ка первак, станешь больше, толстый мудак',threshold:60,type:'temporary',bonus:3,duration:20,effect:'+3 выучки за клик на следующие 20 нажатий'},
+ {id:'pencils',name:'Карандаши',icon:'✏️',caption:'точи-рисуй, дрочи-кайфуй',threshold:100,type:'permanent',bonus:1,effect:'+1 выучка за каждый клик навсегда'},
+ {id:'bundle',name:'Кружка, ручка, зажигалка',icon:'☕',caption:'ты ебень? тебе то это нахера?',threshold:160,type:'permanent',bonus:2,effect:'+2 выучки за каждый клик навсегда'},
+ {id:'energy',name:'Энергетик',icon:'⚡',caption:'выпей банку-зарядись, да и в рот оно ебись',threshold:230,type:'temporary',bonus:5,duration:10,effect:'+5 выучки за клик на следующие 10 нажатий'},
+ {id:'sauce',name:'Соус',icon:'🫙',caption:'че ты ханский соусник недотепа?',threshold:300,type:'stage',bonus:2,effect:'+2 выучки за клик до конца текущего уровня'}
+];
+
 const LOCKED={sc:'СЦ',main:'Главное управление'};
 try{localStorage.removeItem('odn-save');localStorage.removeItem('odn-save-v2');localStorage.removeItem('odn-save-v3')}catch(e){}
-const base={index:0,progress:0,skill:0,authority:12,stamina:68,doneTasks:{},complete:false,tutorialSeen:false,branch:null,pendingTask:null};
-let state={...base,...readSave()}; let toastTimer; let soundOn=false;
+const base={index:0,progress:0,skill:0,authority:12,stamina:68,doneTasks:{},complete:false,tutorialSeen:false,branch:null,pendingTask:null,ownedItems:[],unlockedItems:[],boostClicks:0,boostBonus:0,stageBoost:{},roomView:false};
+let state={...base,...readSave()};state.ownedItems=Array.isArray(state.ownedItems)?state.ownedItems:[];state.unlockedItems=Array.isArray(state.unlockedItems)?state.unlockedItems:[];state.stageBoost=state.stageBoost||{};let toastTimer;let soundOn=false;try{document.body.classList.toggle('dark-mode',localStorage.getItem('odn-theme')==='dark')}catch(e){}
 const $=id=>document.getElementById(id);
 function readSave(){try{return JSON.parse(localStorage.getItem('odn-save-v4')||'{}')}catch{return {}}}
 function save(){try{localStorage.setItem('odn-save-v4',JSON.stringify(state))}catch(e){/* file preview may block storage; the game remains playable */}}
@@ -147,6 +163,7 @@ function renderJourney(){
  const active=$('journeyList').querySelector('.current'); if(active&&window.innerWidth<760)active.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
 }
 function renderTasks(){
+ if(!$('taskList'))return;
  const tasks=stage().tasks||[]; const done=state.doneTasks[state.index]||[];
  $('taskList').innerHTML=tasks.length?tasks.map((t,i)=>`<div class="task ${done.includes(i)?'done':''}"><div class="task-title">${done.includes(i)?'✓ ':''}${t.title}</div><div class="task-desc">${t.desc}</div><div class="task-reward">⚡ ${t.cost} стамины · ${t.reward}</div><div class="task-actions"><button class="task-btn do" data-task="${i}" ${done.includes(i)?'disabled':''}>${done.includes(i)?'Готово':'Выполнить'}</button><button class="task-btn refuse" data-refuse="${i}" ${done.includes(i)?'disabled':''}>Отказаться</button></div></div>`).join(''):'<p>На этом этапе главное — не терять темп. Новые задания появятся по ходу пути.</p>';
  document.querySelectorAll('[data-task]').forEach(b=>b.onclick=()=>doTask(+b.dataset.task));
@@ -178,6 +195,7 @@ function renderDecor(s){
  const items=decorMap[s.scene]||decorMap.academy;
  layer.innerHTML=items.map((it,i)=>`<span class="decor-icon decor-${i+1}" style="left:${it[1]};top:${it[2]};--delay:${i*-1.7}s">${it[0]}</span>`).join('');
 }
+function renderRoomItems(){const layer=$('decorLayer');if(!layer)return;let box=layer.querySelector('.room-items');if(box)box.remove();if(!(state.roomView&&state.index>=3&&state.index<=6))return;box=document.createElement('div');box.className='room-items';const positions=[['12%','67%'],['77%','63%'],['24%','48%'],['65%','42%'],['82%','77%'],['42%','71%']];(state.ownedItems||[]).forEach((id,i)=>{const item=shopItems.find(x=>x.id===id);if(!item)return;const pos=positions[i%positions.length];const el=document.createElement('span');el.className='room-item-icon';el.textContent=item.icon;el.style.left=pos[0];el.style.top=pos[1];el.title=item.name;box.appendChild(el)});layer.appendChild(box)}
 const quips={
  home:['Рюкзак почти собран. Осталось собрать мысли.','Птички уже знают расписание лучше тебя.','Поступить — легко. Главное, не забыть носки.','Мама сказала взять документы. Ты взял зарядку.'],
  noginsk:['Ногинск встречает бодро. Это был намёк.','Кепка на месте. Спокойствие — в разработке.','Абитура: когда даже шнурки проходят испытание.','Курсант, дыши. Инструктор тоже человек.'],
@@ -192,46 +210,130 @@ function showFunnyPhrase(){
  if(options.length>1&&text===lastQuip)text=options[(options.indexOf(text)+1)%options.length];lastQuip=text;
  const bubble=document.createElement('div');bubble.className='funny-quip';bubble.textContent=text;$('scene').appendChild(bubble);setTimeout(()=>bubble.remove(),2800);
 }
+
+function getClickGain(){
+ const permanent=shopItems.filter(item=>item.type==='permanent'&&(state.ownedItems||[]).includes(item.id)).reduce((n,item)=>n+item.bonus,0);
+ const temporary=(state.boostClicks||0)>0?(state.boostBonus||0):0;
+ const stageBonus=(state.stageBoost||{})[state.index]||0;
+ return 1+permanent+temporary+stageBonus;
+}
+function openShop(){
+ const old=document.getElementById('shopModal');if(old)old.remove();
+ const wrap=document.createElement('div');wrap.id='shopModal';wrap.className='modal-backdrop';
+ wrap.innerHTML=`<div class="modal shop-modal"><div class="shop-head"><div><div class="eyebrow">КУРСАНТСКИЙ МАГАЗИН</div><h2>ЧПОК</h2><p>Чрезвычайная помощь оголодавшим курсантам</p></div><button class="close-modal" id="shopClose" aria-label="Закрыть">×</button></div><div class="shop-meta">Выучка: <b>${format(state.skill)}</b> · Порог выучки не списывается. Сначала выиграй мини-игру, потом забери предмет. Пороги и бонусы пока черновые.</div><div class="store-grid" id="storeGrid"></div></div>`;
+ document.body.appendChild(wrap);document.getElementById('shopClose').onclick=()=>wrap.remove();
+ const grid=document.getElementById('storeGrid');
+ grid.innerHTML=shopItems.map(item=>{
+  const owned=(state.ownedItems||[]).includes(item.id), unlocked=(state.unlockedItems||[]).includes(item.id), enough=state.skill>=item.threshold;
+  let action='';
+  if(owned) action='<span class="item-owned">✓ В комнате</span>';
+  else if(unlocked&&enough) action=`<button class="item-buy" data-buy="${item.id}">Купить и поставить</button>`;
+  else if(unlocked) action=`<div class="item-need">Нужно ещё ${format(item.threshold-state.skill)} выучки</div>`;
+  else action=`<div class="minigame-picks"><button data-play="${item.id}|math">Примеры</button><button data-play="${item.id}|maze">Лабиринт</button><button data-play="${item.id}|cups">Стаканы</button></div>`;
+  const stateText=owned?'Предмет уже куплен':unlocked?'Мини-игра пройдена — предмет открыт':`Нужна победа в мини-игре · порог ${item.threshold} выучки`;
+  return `<article class="store-item"><div class="item-icon">${item.icon}</div><div class="item-main"><h3>${item.name}</h3><p class="item-caption">«${item.caption}»</p><p class="item-effect">${item.effect}</p><div class="item-threshold">${stateText}</div>${action}</div></article>`;
+ }).join('');
+ grid.querySelectorAll('[data-play]').forEach(btn=>btn.onclick=()=>{const [itemId,type]=btn.dataset.play.split('|');openMiniGame(itemId,type)});
+ grid.querySelectorAll('[data-buy]').forEach(btn=>btn.onclick=()=>buyItem(btn.dataset.buy));
+}
+function buyItem(id){
+ const item=shopItems.find(x=>x.id===id);if(!item||!(state.unlockedItems||[]).includes(id)||(state.ownedItems||[]).includes(id))return;
+ if(state.skill<item.threshold){showToast('Пока не хватает выучки для покупки.');return}
+ state.ownedItems.push(id);
+ if(item.type==='temporary'){state.boostBonus=(state.boostBonus||0)+item.bonus;state.boostClicks=Math.max(state.boostClicks||0,item.duration)}
+ if(item.type==='stage'){state.stageBoost=state.stageBoost||{};state.stageBoost[state.index]=(state.stageBoost[state.index]||0)+item.bonus}
+ save();openShop();render();showToast(`${item.name} куплен и добавлен в комнату!`);
+}
+function finishMiniGame(itemId,won){
+ const modal=document.getElementById('minigameModal');if(modal)modal.remove();
+ if(won){state.unlockedItems=state.unlockedItems||[];if(!state.unlockedItems.includes(itemId))state.unlockedItems.push(itemId);save();showToast('Победа! Предмет открыт для покупки.');}
+ else showToast('Не получилось — предмет пока закрыт. Попробуй ещё раз.');
+ openShop();
+}
+function openMiniGame(itemId,type){
+ const old=document.getElementById('shopModal');if(old)old.remove();
+ const item=shopItems.find(x=>x.id===itemId);if(!item)return;
+ const wrap=document.createElement('div');wrap.id='minigameModal';wrap.className='modal-backdrop minigame-backdrop';
+ wrap.innerHTML=`<div class="modal mini-modal"><div class="shop-head"><div><div class="eyebrow">МИНИ-ИГРА · ЧПОК</div><h2>${type==='math'?'Разминка для мозга':type==='maze'?'Путь к перекусу':'Под каким стаканом?'}</h2><p>Победа откроет предмет «${item.name}».</p></div><button class="close-modal" id="miniClose" aria-label="Закрыть">×</button></div><div id="minigameBody"></div></div>`;
+ document.body.appendChild(wrap);document.getElementById('miniClose').onclick=()=>{wrap.remove();openShop()};
+ if(type==='math')startMathGame(itemId);
+ if(type==='maze')startMazeGame(itemId);
+ if(type==='cups')startCupGame(itemId);
+}
+function startMathGame(itemId){
+ const body=document.getElementById('minigameBody');let q=0,correct=0;
+ function next(){
+  if(q>=3){finishMiniGame(itemId,correct>=2);return}
+  const a=1+Math.floor(Math.random()*12),b=1+Math.floor(Math.random()*12),op=Math.random()<.5?'+':'−',answer=op==='+'?a+b:a-b;
+  const choices=new Set([answer]);while(choices.size<4)choices.add(answer+Math.floor(Math.random()*9)-4);
+  const list=[...choices].sort(()=>Math.random()-.5);
+  body.innerHTML=`<div class="mini-prompt">Пример ${q+1} из 3: <b>${a} ${op} ${b} = ?</b></div><div class="answer-grid">${list.map(v=>`<button class="answer-btn" data-answer="${v}">${v}</button>`).join('')}</div><p class="mini-feedback">Верных ответов: ${correct}</p>`;
+  body.querySelectorAll('[data-answer]').forEach(btn=>btn.onclick=()=>{if(+btn.dataset.answer===answer)correct++;q++;next()});
+ }
+ next();
+}
+function startMazeGame(itemId){
+ const body=document.getElementById('minigameBody');const map=['S.###','#.#.#','#...#','###.#','....E'];let r=0,c=0,moves=0,finished=false;
+ function draw(message='Найди выход. Стрелки работают и на клавиатуре.'){
+  body.innerHTML=`<p class="mini-feedback">${message} Шаги: ${moves}/24</p><div class="maze-grid">${map.map((row,ri)=>row.split('').map((cell,ci)=>`<span class="maze-cell ${cell==='#'?'wall':''} ${ri===r&&ci===c?'player':''} ${cell==='E'?'exit':''}">${ri===r&&ci===c?'🧑‍🚒':cell==='E'?'🚪':cell==='#'?'':'·'}</span>`).join('')).join('')}</div><div class="maze-controls"><button data-move="up">↑</button><div><button data-move="left">←</button><button data-move="down">↓</button><button data-move="right">→</button></div></div>`;
+  body.querySelectorAll('[data-move]').forEach(b=>b.onclick=()=>move(b.dataset.move));
+ }
+ function move(dir){if(finished)return;let nr=r,nc=c;if(dir==='up')nr--;if(dir==='down')nr++;if(dir==='left')nc--;if(dir==='right')nc++;moves++;if(nr<0||nc<0||nr>=5||nc>=5||map[nr][nc]==='#'){draw('Тупик! Попробуй другой путь.');if(moves>=24){finished=true;setTimeout(()=>finishMiniGame(itemId,false),300)}return}r=nr;c=nc;if(map[r][c]==='E'){finished=true;finishMiniGame(itemId,true);return}if(moves>=24){finished=true;setTimeout(()=>finishMiniGame(itemId,false),300);return}draw()}
+ const keyHandler=e=>{const keys={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'};if(keys[e.key]){e.preventDefault();move(keys[e.key])}};window.addEventListener('keydown',keyHandler);const oldFinish=finishMiniGame;
+ draw();
+ const watcher=setInterval(()=>{if(!document.getElementById('minigameModal')){clearInterval(watcher);window.removeEventListener('keydown',keyHandler)}},500);
+}
+function startCupGame(itemId){
+ const body=document.getElementById('minigameBody');let order=[0,1,2],ball= Math.floor(Math.random()*3),showBall=true,shuffling=true,steps=0;
+ function draw(msg){body.innerHTML=`<p class="mini-prompt">${msg}</p><div class="cup-row">${order.map((id,pos)=>`<button class="cup-btn ${shuffling?'shuffling':''}" data-pos="${pos}">${showBall&&id===ball?'🟡':'🥤'}<small>Стакан ${pos+1}</small></button>`).join('')}</div>`;body.querySelectorAll('[data-pos]').forEach(btn=>btn.onclick=()=>{if(shuffling)return;finishMiniGame(itemId,order[+btn.dataset.pos]===ball)})}
+ draw('Запомни, где шарик…');setTimeout(()=>{showBall=false;let interval=setInterval(()=>{const a=Math.floor(Math.random()*3),b=(a+1+Math.floor(Math.random()*2))%3;[order[a],order[b]]=[order[b],order[a]];steps++;draw('Перемешиваем стаканы…');if(steps>=6){clearInterval(interval);shuffling=false;draw('Где шарик? Выбери стакан!')}},420)},950);
+}
+function renderSettings(){
+ const old=document.getElementById('settingsModal');if(old)old.remove();const wrap=document.createElement('div');wrap.id='settingsModal';wrap.className='modal-backdrop';
+ const dark=document.body.classList.contains('dark-mode');
+ wrap.innerHTML=`<div class="modal settings-modal"><div class="shop-head"><div><div class="eyebrow">ИГРОВОЕ МЕНЮ</div><h2>Настройки</h2></div><button class="close-modal" id="settingsClose">×</button></div><div class="settings-row"><div><b>Тёмная тема</b><small>Меняет оформление панелей игры.</small></div><button class="theme-toggle" id="themeToggle">${dark?'Включена':'Выключена'}</button></div><div class="settings-row reset-row"><div><b>Сбросить сохранение</b><small>Начать путь заново; купленные вещи тоже пропадут.</small></div><button class="reset-danger" id="resetSave">Сбросить</button></div></div>`;
+ document.body.appendChild(wrap);document.getElementById('settingsClose').onclick=()=>wrap.remove();
+ document.getElementById('themeToggle').onclick=()=>{const on=!document.body.classList.contains('dark-mode');document.body.classList.toggle('dark-mode',on);try{localStorage.setItem('odn-theme',on?'dark':'light')}catch(e){};document.getElementById('themeToggle').textContent=on?'Включена':'Выключена'};
+ document.getElementById('resetSave').onclick=()=>{if(confirm('Сбросить весь прогресс, предметы и задания?')){try{localStorage.removeItem('odn-save-v4')}catch(e){}state={...base,doneTasks:{},ownedItems:[],unlockedItems:[],stageBoost:{},roomView:false};save();wrap.remove();render();showToast('Сохранение сброшено. Путь начинается заново.')}};
+}
 function renderPeriodicTask(){
  const previous=document.getElementById('periodicTaskModal');if(previous)previous.remove();
  if(state.pendingTask===null||state.pendingTask===undefined)return;
  const task=(stage().tasks||[])[state.pendingTask];if(!task){state.pendingTask=null;save();return}
  const index=state.pendingTask;
  const wrap=document.createElement('div');wrap.id='periodicTaskModal';wrap.className='modal-backdrop';
- wrap.innerHTML=`<div class="modal"><div class="modal-icon">📣</div><div class="eyebrow">НОВОЕ ЗАДАНИЕ · ${format(state.skill)} КЛИКОВ</div><h2>${task.title}</h2><p>${task.desc}</p><div class="task-reward" style="margin-top:12px">⚡ ${task.cost} стамины · ${task.reward}</div><div class="task-actions" style="margin-top:16px"><button class="continue-btn" id="popupDo">Выполнить</button><button class="task-btn refuse" id="popupRefuse">Отказаться</button></div></div>`;
+ wrap.innerHTML=`<div class="modal"><div class="modal-icon">📣</div><div class="eyebrow">НОВОЕ ЗАДАНИЕ · ${format(state.skill)} КЛИКОВ</div><h2>${task.title}</h2><p>${task.desc}</p><div class="task-reward" style="margin-top:12px">⚡ ${TASK_ACCEPT_COST} стамины · ${task.reward}</div><div class="task-actions" style="margin-top:16px"><button class="continue-btn" id="popupDo">Выполнить</button><button class="task-btn refuse" id="popupRefuse">Отказаться</button></div></div>`;
  document.body.appendChild(wrap);
  document.getElementById('popupDo').onclick=()=>doTask(index);
  document.getElementById('popupRefuse').onclick=()=>refuseTask(index);
 }
 function render(){
  const s=stage();
- $('stageEyebrow').textContent=s.eyebrow;$('stageTitle').textContent=s.title;$('stagePlace').textContent=s.place;$('stageTag').textContent=(state.index>=14?getRank().toUpperCase()+' · АГЗ':s.tag);$('rankOverlay').innerHTML=rankInsignia();$('stageBlurb').textContent=s.blurb;$('sceneLabel').textContent=s.label;$('bubble').innerHTML=s.bubble;
- $('scene').className='scene '+s.scene;$('sceneArt').innerHTML=stageSVG(s);renderDecor(s);
- $('heroImg').src=heroPath();$('heroImg').alt='Герой: '+s.tag;
+ const canRoom=state.index>=3&&state.index<=6;const roomMode=canRoom&&state.roomView;const roomStage=stages[3];$('stageEyebrow').textContent=s.eyebrow;$('stageTitle').textContent=s.title;$('stagePlace').textContent=s.place;$('stageTag').textContent=(state.index>=14?getRank().toUpperCase()+' · АГЗ':s.tag);$('rankOverlay').innerHTML=rankInsignia();$('stageBlurb').textContent=s.blurb;$('sceneLabel').textContent=roomMode?'МОЯ КОМНАТА · '+s.tag:s.label;$('bubble').innerHTML=roomMode?['Рюкзак собран. Психологически — нет.','Птички уже ушли на самоподготовку.','План на вечер: лечь пораньше. Ну конечно.'][state.index%3]:s.bubble;
+ $('roomBtn').style.display=canRoom?'inline-flex':'none';$('scene').className='scene '+(roomMode?'home dorm':s.scene);$('sceneArt').innerHTML=stageSVG(roomMode?roomStage:s);renderDecor(roomMode?roomStage:s);renderRoomItems();
+ $('heroImg').src=roomMode?HERO_ACAD:heroPath();$('heroImg').alt='Герой: '+s.tag;
  $('progressCount').textContent=`${format(Math.min(state.progress,s.goal))} / ${format(s.goal)}`;$('progressFill').style.width=`${Math.min(100,state.progress/s.goal*100)}%`;
  $('skillStat').textContent=format(state.skill);$('authorityStat').textContent=format(state.authority);$('staminaStat').textContent=format(state.stamina);$('staminaFill').style.width=state.stamina+'%';$('staminaText').textContent=`${state.stamina} / 100`;
- $('clickBtn').innerHTML=`${s.action}<span class="tap-hint">+1 выучка · +2 стамины · нажми или коснись</span>`;$('clickBtn').disabled=state.complete;
+ $('clickBtn').innerHTML=`${s.action}<span class="tap-hint">+${getClickGain()} выучки · +2 стамины · нажми или коснись</span>`;$('clickBtn').disabled=state.complete;
  $('regenHint').textContent=state.index===0?'Каждый клик даёт выучку и возвращает силы':'Клики дают выучку и понемногу возвращают стамину';
  renderJourney();renderTasks();renderCheckpoint();renderPeriodicTask();
 }
 function markComplete(){state.progress=stage().goal;state.complete=true;state.branch=null;save();render();}
-function clickAction(){if(state.complete||state.pendingTask!==null&&state.pendingTask!==undefined)return;state.progress++;state.skill++;const shouldShowPhrase=state.skill%8===0;state.stamina=clamp(state.stamina+2,0,100);if(state.progress>=stage().goal)state.complete=true;if(state.skill%30===0){const list=stage().tasks||[];const done=state.doneTasks[state.index]||[];const next=list.findIndex((_,i)=>!done.includes(i));if(next>=0)state.pendingTask=next;}
+function clickAction(){if(state.complete||state.pendingTask!==null&&state.pendingTask!==undefined)return;const beforeSkill=state.skill,gain=getClickGain();state.progress+=gain;state.skill+=gain;const shouldShowPhrase=Math.floor(state.skill/8)>Math.floor(beforeSkill/8);state.stamina=clamp(state.stamina+2,0,100);if(state.boostClicks>0){state.boostClicks--;if(state.boostClicks===0)state.boostBonus=0}if(state.progress>=stage().goal)state.complete=true;if(Math.floor(state.skill/30)>Math.floor(beforeSkill/30)){const list=stage().tasks||[];const done=state.doneTasks[state.index]||[];const next=list.findIndex((_,i)=>!done.includes(i));if(next>=0)state.pendingTask=next;}
  const img=$('heroImg');img.classList.remove('tapped','training');void img.offsetWidth;img.classList.add(state.index===1||state.index===2?'training':'tapped');setTimeout(()=>img.classList.remove('tapped','training'),600);
- const scene=$('scene');const pop=document.createElement('span');pop.className='click-burst';pop.textContent='+1 выучка';scene.appendChild(pop);setTimeout(()=>pop.remove(),900);
+ const scene=$('scene');const pop=document.createElement('span');pop.className='click-burst';pop.textContent='+'+gain+' выучки';scene.appendChild(pop);setTimeout(()=>pop.remove(),900);
  if(state.progress>=stage().goal)state.complete=true;save();render();if(shouldShowPhrase&&!state.pendingTask)showFunnyPhrase();
  if(state.complete&&state.index===0&&!state.tutorialSeen)openTutorial();
 }
-function doTask(i){const t=(stage().tasks||[])[i];if(!t)return;if(state.stamina<t.cost){showToast(`Нужно ещё ${t.cost-state.stamina} стамины — набери её кликами.`);return}
- state.stamina-=t.cost;state.authority+=t.delta;state.doneTasks[state.index]=[...(state.doneTasks[state.index]||[]),i];if(state.pendingTask===i)state.pendingTask=null;save();render();showToast(`Задание выполнено · авторитет +${t.delta}`)}
-function refuseTask(i){if((state.doneTasks[state.index]||[]).includes(i))return;const task=stage().tasks[i];const requested=task.refuseClicks||12;const penalty=Math.min(requested,state.progress);const respectPenalty=task.refuseAuthority||2;state.progress=Math.max(0,state.progress-penalty);state.authority=Math.max(0,state.authority-respectPenalty);state.doneTasks[state.index]=[...(state.doneTasks[state.index]||[]),i];if(state.pendingTask===i)state.pendingTask=null;state.complete=false;save();render();showToast(task.refuseText||`Отказ: −${penalty} выучки и −${respectPenalty} авторитета`)}
-function advance(){if(state.index>=stages.length-1)return;if((state.index===7&&state.branch!=='academy')||(state.index===13&&state.branch!=='agz'))return;state.index++;state.progress=0;state.complete=false;state.branch=null;state.pendingTask=null;save();render();window.scrollTo({top:0,behavior:'smooth'});}
+function doTask(i){const t=(stage().tasks||[])[i];if(!t)return;if(state.stamina<TASK_ACCEPT_COST){showToast(`Нужно ${TASK_ACCEPT_COST} стамины. Набери её кликами или откажись с потерей выучки.`);return}
+ state.stamina-=TASK_ACCEPT_COST;state.authority+=t.delta;state.doneTasks[state.index]=[...(state.doneTasks[state.index]||[]),i];if(state.pendingTask===i)state.pendingTask=null;save();render();showToast(`Задание выполнено · стамина −${TASK_ACCEPT_COST} · авторитет +${t.delta}`)}
+function refuseTask(i){if((state.doneTasks[state.index]||[]).includes(i))return;const task=stage().tasks[i];const skillPenalty=TASK_REFUSE_SKILL;const progressPenalty=Math.min(skillPenalty,state.progress);const respectPenalty=TASK_REFUSE_AUTHORITY;state.stamina=Math.max(0,state.stamina-TASK_REFUSE_STAMINA);state.progress=Math.max(0,state.progress-progressPenalty);state.skill=Math.max(0,state.skill-skillPenalty);state.authority=Math.max(0,state.authority-respectPenalty);state.doneTasks[state.index]=[...(state.doneTasks[state.index]||[]),i];if(state.pendingTask===i)state.pendingTask=null;state.complete=false;save();render();showToast(`Отказ: стамина −${TASK_REFUSE_STAMINA}, выучка −${skillPenalty}, авторитет −${respectPenalty}`)}
+function advance(){if(state.index>=stages.length-1)return;if((state.index===7&&state.branch!=='academy')||(state.index===13&&state.branch!=='agz'))return;state.index++;state.progress=0;state.complete=false;state.branch=null;state.pendingTask=null;state.roomView=false;save();render();window.scrollTo({top:0,behavior:'smooth'});}
 function openTutorial(){if(document.querySelector('.modal-backdrop'))return;const mount=$('modalMount');mount.innerHTML=`<div class="modal-backdrop"><div class="modal"><div class="modal-icon">🎒</div><h2>Первые 50 кликов!</h2><p>Так начинается твой путь. Каждый клик приносит <b>выучку</b>, немного восполняет <b>стамину</b>, а задания помогают заработать <b>авторитет</b>. Отказаться можно — но за отказ снимется часть выучки.</p><button class="continue-btn" id="tutorialOk">Понял, дальше →</button></div></div>`;$('tutorialOk').onclick=()=>{state.tutorialSeen=true;save();mount.innerHTML='';render()}}
 $('clickBtn').addEventListener('click',clickAction);
 // Вся свободная область сцены работает как большая зона клика.
 $('scene').addEventListener('click',e=>{if(e.target.closest('button,a'))return;clickAction()});
-$('resetBtn').onclick=()=>{let ok=true;try{ok=confirm('Начать игру заново? Локальное сохранение будет сброшено.')}catch(e){}if(ok){try{localStorage.removeItem('odn-save-v4')}catch(e){}state={...base,doneTasks:{}};render();showToast('Новый путь начинается!')}};
-$('taskScrollBtn').onclick=()=>document.querySelector('.side').scrollIntoView({behavior:'smooth',block:'center'});
-$('soundBtn').onclick=()=>{soundOn=!soundOn;$('soundBtn').textContent=soundOn?'🔊 Звук: вкл.':'🔈 Звук: выкл.';showToast(soundOn?'Звуковые эффекты появятся позже':'Звук выключен')};
+$('shopBtn').onclick=openShop;$('settingsBtn').onclick=renderSettings;$('roomBtn').onclick=()=>{state.roomView=!state.roomView;save();render()};
 render();if(state.index===0&&state.complete&&!state.tutorialSeen)setTimeout(openTutorial,200);
 </script>
 </body>
